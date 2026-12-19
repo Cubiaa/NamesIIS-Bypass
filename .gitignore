@@ -1,0 +1,19 @@
+# 构建产物
+*.exe
+*.dll
+*.pdb
+*.obj
+*.test
+
+# 泄露出的敏感凭据与临时文件
+*.xml
+*.log
+*.tmp
+cfg.xml
+web.config
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
